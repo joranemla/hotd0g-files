@@ -24,61 +24,6 @@ no jailbreak and no kernel exploit. See [Access routes](#access-routes).
 > iOS 27 it needs a FileProvider carrier (iOS 15/16/17 don't). See
 > [Signing: hotd0g](#signing-hotd0g-ios-161718).
 
-## Related iOS research: hotd0g and DarkSword
-
-**hotd0g** is the sandbox escape this app falls back to on iOS 15 to 18 and on
-iOS 27.3 beta 2 or later; **worse_query** covers iOS 26 and 27. Neither needs a
-jailbreak and neither is a kernel exploit.
-
-**DarkSword** is a separate line of iOS research: a kernel exploit (iOS
-26.0.1 and below) and the WebKit RCE that was captured in the wild. Hotd0g
-Files does not require a kernel exploit — it stays in userspace, which is why
-it works on iOS versions DarkSword cannot reach. The two are complementary:
-DarkSword research targets the kernel, this app only asks for a sandbox grant
-to read app containers and clean caches.
-
-
-<p align="center"><img src="screenshots/ipad-home.webp" width="520" alt="Hotd0g Files home screen on iPad"></p>
-
-**iOS 26 (26.0 to 26.7.3):** supported since 0.7; tested on 26.7.1. worse_query reaches the app, extension, daemon and app group
-containers there, but not System Data or the system groups, so Hotd0g Files hides
-those two and the Cache Cleaner has no crash-log section. A full inode scan
-would take most of an hour on iOS 26, so App Data, Extension Data and App
-Groups are listed from the LaunchServices database instead (found once and
-remembered). Internal Daemons aren't in that database: the first scan for them
-takes long, later ones only check new files. Apps, backups, restores, clearing
-app data, the Cache Cleaner and the file browser work as on iOS 27. App icons
-don't: iOS 26 hands Hotd0g Files only placeholder icons and doesn't let it read
-other apps' bundles, so apps show a placeholder (see App Store Icons below).
-
-**iOS 16, 17 and 18:** supported through hotd0g, which reaches
-`/private/var/mobile/Containers` and `/private/var/mobile/Media`. Folders
-under `/private/var/mobile/Library` are refused there: `Logs/CrashReporter`
-on every iOS 15 to 18 device tested, and all of Library on iOS 18.7.8
-([#98](https://github.com/kolbicz/WQFiles/issues/98)). iOS 27 opens them,
-except some on iOS 27.2.1 (see the table below).
-The container parents can
-be listed directly after hotd0g grants them, so App Data, Extension Data,
-Internal Daemons and App Groups appear without the hours-long
-"Scan all files?" pass. App names come from the LaunchServices database, which
-hotd0g can read on these releases. This support is experimental: it needs,
-on iOS 18, a FileProvider carrier (iOS 16/17
-reach the folders without one). It was tested with a free certificate on
-iOS 16, 17 and 18; on iOS 16 and 17 apps also show their own icons.
-
-**iOS 15:** supported the same way; hotd0g was tested on an iPad (iPad5,3)
-with iOS 15.8.8. lsd keeps the app database under `/private/var/containers`
-there, out of hotd0g's reach, so app names come from LaunchServices itself
-instead. The Shortcuts actions need iOS 16, so they are missing there;
-everything else is the same as on iOS 16. On iOS 15 the editors (text, plist, hex, SQLite) show
-their own Back button so they can ask about unsaved changes; swiping back
-doesn't ask. Crash Logs can't be read there: hotd0g's grant for
-`Library/Logs/CrashReporter` is refused. iOS 14 and older are not supported.
-
-Hotd0g Files is available in 44 languages (see [Translations](#translations)). It follows
-the device language; **Language** in Hotd0g Files' Settings picks another, used
-from the next start.
-
 ## Tested devices
 
 Tested by the maintainer on:
