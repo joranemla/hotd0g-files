@@ -462,7 +462,7 @@ source, stays when App Store Icons is turned off, and **Reset Icon** removes it.
 Hotd0g Files adds thirteen actions to the Shortcuts app, for shortcuts and automations.
 They run without opening Hotd0g Files. They need iOS 16 or later.
 
-**Step by step:** [Clean caches with Shortcuts](docs/clean-caches-with-shortcuts.md)
+**Step by step:** [Clean caches with Shortcuts](app/docs/clean-caches-with-shortcuts.md)
 builds a shortcut that cleans the apps you choose, by tap or every night.
 
 | Action | Takes | Gives |
@@ -785,7 +785,7 @@ https://raw.githubusercontent.com/kolbicz/WQFiles/main/source.json
 Or download `WQFiles.ipa` from [Releases](https://github.com/kolbicz/WQFiles/releases) and sign it yourself.
 With TrollStore or TrollStore Lite, install `WQFiles-trollstore.tipa` instead.
 
-**[Sideload Hotd0g Files properly](docs/sideloading.md)** compares the tools
+**[Sideload Hotd0g Files properly](app/docs/sideloading.md)** compares the tools
 (AltStore, SideStore, Impactor, Sideloadly, LiveContainer, certificate
 signers, Signulous, TrollStore) and covers every signing problem reported so
 far.
