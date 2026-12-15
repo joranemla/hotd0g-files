@@ -8,12 +8,12 @@
 
 </div>
 
-# Hotd0g Files
+# hotd0g — Hotd0g Files
 
-**Hotd0g Files** is a file browser, app data manager and cache cleaner for iOS 15
-and later. On iOS 26 and 27 it is built on worse_query; on iOS 15, 16, 17 and 18, and
-on iOS 27.3 beta 2 or later, it uses **hotd0g** instead. Both are sandbox
-escapes: no jailbreak and no kernel exploit. See [Access routes](#access-routes).
+**Hotd0g Files** is a **hotd0g** file browser, app data manager and cache cleaner for
+iOS 15 and later. It uses **hotd0g** on iOS 15, 16, 17 and 18 and on iOS 27.3 beta 2
+or later; on iOS 26 and 27 it falls back to worse_query. Both are sandbox escapes:
+no jailbreak and no kernel exploit. See [Access routes](#access-routes).
 
 > [!WARNING]
 > **Apple patched worse_query in iOS 27.3 beta 2** (build 24C5049d). Hotd0g Files
