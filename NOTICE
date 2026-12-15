@@ -1,0 +1,22 @@
+Hotd0g Files
+============
+
+A fork of WQ Files (https://github.com/kolbicz/WQFiles), licensed under the
+GNU General Public License v3.0 or later. The original LICENSE is kept
+unchanged in this repository.
+
+Changes in this fork
+--------------------
+  1. The project is presented as "Hotd0g Files" (display name, README title,
+     user-facing strings across the 44 localisations).
+  2. README: added a "Related iOS research" section describing hotd0g,
+     worse_query and DarkSword.
+  3. No code changes in this revision.
+
+Original
+--------
+  Name     WQ Files / Worse Query Files
+  URL      https://github.com/kolbicz/WQFiles
+  License  GPL-3.0-or-later
+
+This project is not affiliated with or endorsed by the original author.
