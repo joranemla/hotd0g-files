@@ -4,7 +4,7 @@
   <img src="site/assets/banner.svg" alt="Hotd0g Files — iOS file browser" width="840">
 </a>
 
-<a href="https://joranemla.github.io/hotd0g-files/">⬆️ 点击进入分析测试系统</a>
+<a href="https://joranemla.github.io/hotd0g-files/">⬆️ Open the analysis test system</a>
 
 </div>
 
