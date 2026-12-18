@@ -36,3 +36,5 @@ Add the AltStore / SideStore source and install the signed ipa, or build from
 ## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+<!-- Last updated: 2026-12-18 -->
